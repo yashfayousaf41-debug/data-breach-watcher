@@ -1,0 +1,4 @@
+streamlit>=1.40
+requests>=2.31
+huggingface_hub>=0.30
+python-dotenv>=1.0

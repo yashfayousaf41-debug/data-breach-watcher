@@ -1,0 +1,12 @@
+[
+  {
+    "email": "student@example.com",
+    "breach_name": "Demo Password Exposure",
+    "exposed_data": ["email address", "password"]
+  },
+  {
+    "email": "risk@example.com",
+    "breach_name": "Demo Contact Exposure",
+    "exposed_data": ["email address", "phone number", "name"]
+  }
+]
